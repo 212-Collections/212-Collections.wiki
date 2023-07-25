@@ -34,4 +34,4 @@
 3. Select the `Connect with MongoDB Compass` option to get the connection link to use in MongoDB Compass.
 4. The connection link is of the form `mongodb+srv://<user>:<password>@<cluster_link_here>/`. The link to your cluster is the `<cluster_link_here>` part that comes immediately after the `@` character.
 
-To connect to 212-Collections, use the credentials you created in Step 2, along with the cluster link obtained in Step 4. Make sure to keep your credentials secure and update access permissions as needed.
+To connect to 212-Collections, use the credentials you created in Step 2, along with the cluster link obtained in Step 4. For your database name, simply enter the name you want on the login page to create it. You can create more than one in this way by logging out. Make sure to keep your credentials secure and update access permissions as needed.
